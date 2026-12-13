@@ -1,0 +1,15 @@
+{
+  "name": "@cartbase/theme-default",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@cartbase/security": "workspace:*",
+    "@cartbase/shared": "workspace:*",
+    "@cartbase/theme-sdk": "workspace:*"
+  }
+}

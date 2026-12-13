@@ -1,0 +1,29 @@
+{
+  "name": "@cartbase/worker",
+  "version": "0.5.2",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@cartbase/core": "workspace:*",
+    "@cartbase/database": "workspace:*",
+    "@cartbase/plugin-admin-i18n": "workspace:*",
+    "@cartbase/plugin-email-notifications": "workspace:*",
+    "@cartbase/plugin-manual-payment": "workspace:*",
+    "@cartbase/plugin-paypal": "workspace:*",
+    "@cartbase/plugin-sdk": "workspace:*",
+    "@cartbase/plugin-stripe": "workspace:*",
+    "@cartbase/security": "workspace:*",
+    "@cartbase/shared": "workspace:*",
+    "@cartbase/theme-sdk": "workspace:*",
+    "@cartbase/theme-default": "workspace:*",
+    "@cartbase/theme-fashion": "workspace:*",
+    "@cartbase/theme-beauty": "workspace:*",
+    "@cartbase/theme-electronics": "workspace:*",
+    "@cartbase/theme-jewelry": "workspace:*",
+    "@cartbase/theme-home": "workspace:*",
+    "@cartbase/theme-sports": "workspace:*",
+    "@cartbase/theme-single-product": "workspace:*",
+    "hono": "4.13.16",
+    "zod": "4.6.7"
+  }
+}

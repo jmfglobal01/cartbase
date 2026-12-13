@@ -1,0 +1,48 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "WebWorker", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": false,
+    "noEmit": true,
+    "types": ["@cloudflare/workers-types", "@cloudflare/vitest-plugin/types", "node"],
+    "baseUrl": ".",
+    "paths": {
+      "@cartbase/shared": ["./packages/shared/src/index.ts"],
+      "@cartbase/security": ["./packages/security/src/index.ts"],
+      "@cartbase/database": ["./packages/database/src/index.ts"],
+      "@cartbase/core": ["./packages/core/src/index.ts"],
+      "@cartbase/plugin-sdk": ["./packages/plugin-sdk/src/index.ts"],
+      "@cartbase/theme-sdk": ["./packages/theme-sdk/src/index.ts"],
+      "@cartbase/plugins/*": ["./plugins/*/src/index.ts"],
+      "@cartbase/themes/*": ["./themes/*/src/index.ts"]
+    }
+  },
+  "include": [
+    "apps/**/*.ts",
+    "apps/**/*.tsx",
+    "packages/**/*.ts",
+    "packages/**/*.tsx",
+    "plugins/**/*.ts",
+    "themes/**/*.ts",
+    "scripts/**/*.mjs",
+    "tests/**/*.ts",
+    "e2e/**/*.ts",
+    "playwright.config.ts",
+    "playwright.screenshots.config.ts",
+    "vitest.config.ts",
+    "vitest.cli.config.ts"
+  ],
+  "exclude": ["node_modules", "dist", "**/dist", "apps/docs"]
+}

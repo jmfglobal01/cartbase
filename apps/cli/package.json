@@ -1,0 +1,16 @@
+{
+  "name": "@cartbase/cli",
+  "version": "0.5.2",
+  "private": true,
+  "type": "module",
+  "description": "Agent-friendly CartBase admin CLI.",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "cartbase": "./bin/cartbase.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/cartbase.mjs"
+  }
+}

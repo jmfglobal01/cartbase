@@ -1,0 +1,33 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "cartbase",
+  "main": "apps/worker/src/index.ts",
+  "compatibility_date": "2026-10-29",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "run_worker_first": ["/api/*", "/webhooks/*", "/media/*", "/sitemap.xml", "/robots.txt", "/setup"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cloudcart",
+      "database_id": "ee26c4f4-c9b5-4f67-a38c-fec858673a8f",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "triggers": {
+    "crons": ["*/5 * * * *"]
+  },
+  "vars": {
+    "APP_ENV": "production",
+    "STORE_NAME": "CartBase",
+    "STORE_CURRENCY": "INR",
+    "STORE_TIMEZONE": "GMT+5:30"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
